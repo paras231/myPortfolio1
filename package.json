@@ -1,6 +1,6 @@
 {
   "name": "newsapp",
-  "homepage": "http://paras231.github.io/myPortfolio",
+  "homepage": "http://paras231.github.io/myPortfolio1",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -32,9 +32,9 @@
   },
   "scripts": {
     "predeploy": "npm run build",
-   "deploy": "gh-pages -d build",
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "deploy": "gh-pages -d build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
